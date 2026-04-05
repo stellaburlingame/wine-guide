@@ -170,7 +170,9 @@
     }
     .wine-wrapper {
         margin-top: 0.5rem !important;
+        margin-bottom: 0.5rem !important;
         width: 100% !important;
+        height: 7.8in !important;
     }
     .bg-wine-body {
         height: 0.5rem !important;
@@ -196,9 +198,23 @@
     .wine-card-image-producer {
         width: 30% !important;
     }
-    
+    .producer-background {
+        width: 18% !important;
+    }
+    .wine-summary {
+        width: 82% !important;
+    }
+
 
     .producer-background::before {
         background-size: 40px auto !important;
+    }
+    .winemaking {
+        width: 85% !important;
+    }
+    .wine-region-image {
+        width: 15% !important;
+        /* width: max-content !important; */
+        /* max-height: 200px !important; */
     }
 }

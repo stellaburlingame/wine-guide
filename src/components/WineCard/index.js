@@ -30,6 +30,14 @@ function Index(props) {
     if (props.varietals[props.wine['Varietal']] === undefined) {
         console.log(props.wine['Varietal']);
     }
+    const reviews = Array.isArray(wine["Reviews"]) ? wine["Reviews"] : [];
+    const reviewPoints = reviews
+        .map((review) => Number(review.points))
+        .filter((points) => !Number.isNaN(points));
+    const bestReview = reviewPoints.length ? Math.max(...reviewPoints) : null;
+    const averageReview = reviewPoints.length
+        ? (reviewPoints.reduce((sum, points) => sum + points, 0) / reviewPoints.length).toFixed(1)
+        : null;
     return (
     <Card className='wine-card' bg={"Light"}>
     <Card.Header>
@@ -112,7 +120,7 @@ function Index(props) {
             )}
             </div>
         </div>
-        <ListGroup variant="flush" className="col-lg-9 col-md-9 col-sm-9 wine-list-group">
+        <ListGroup variant="flush" className="col-lg-9 col-md-9 col-sm-9 wine-list-group wine-summary">
             {/* {icons(wine)} */}
             {wine["Summary"] && (
             <ListGroup.Item>
@@ -124,6 +132,17 @@ function Index(props) {
                 <strong>Uniqueness:</strong> {wine["Unique Summary"]}
             </ListGroup.Item>
             )}
+            {/* {reviewPoints.length > 0 && (
+                <ListGroup.Item>
+                    <strong>Reviews:</strong>{' '}
+                    <Badge bg="light" text="dark" className="wine-pairing-text">
+                        Best {bestReview}
+                    </Badge>{' '}
+                    <Badge bg="light" text="dark" className="wine-pairing-text">
+                        Avg {averageReview}
+                    </Badge>
+            </ListGroup.Item>
+            )} */}
             <ListGroup.Item>
             <strong>Stella pairing:</strong> {wine["Stella Recommended"].split(', ').map((pairing, i) => (
                 <Badge bg="light" text="dark" key={i} className="wine-pairing-text">
@@ -208,6 +227,14 @@ function Index(props) {
                         <Accordion.Item eventKey="0">
                             <Accordion.Header>
                                 <span style={{fontWeight: 'bold'}}>Professional Ratings</span>
+                                <span className="px-2"> - </span>
+                                <Badge className="adge wine-vintage bg-secondary">
+                                    Best {bestReview}
+                                </Badge>
+                                <span className="px-2"> - </span>
+                                <Badge className="adge wine-vintage bg-secondary">
+                                    Avg {averageReview}
+                                </Badge>
                             </Accordion.Header>
                             <Accordion.Body className="p-0">
                                 <ListGroup variant="flush">
