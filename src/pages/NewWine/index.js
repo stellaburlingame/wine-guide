@@ -45,7 +45,7 @@ class index extends React.Component {
                     .map(w => w["introduced"]);
                   const mostRecentDates = [...new Set(introducedDates)]
                     .sort((a, b) => new Date(b) - new Date(a))
-                    .slice(0, 3);
+                    // .slice(0, 3);
                   const formatIntroducedDate = (dateStr) => {
                     const date = new Date(dateStr);
                     const day = date.getDate();
