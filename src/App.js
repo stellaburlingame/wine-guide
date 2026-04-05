@@ -22,6 +22,7 @@ import TableOfConents from "./pages/TableOfConents";
 import Home from "./pages/home";
 import NotFound from "./pages/NotFound";
 import WineMenu from "./pages/WineMenu";
+import MissingPairings from "./pages/MissingPairings";
 
 import Definitions from "./pages/definitions";
 import Credits from "./pages/credits";
@@ -170,6 +171,7 @@ class App extends React.Component {
             <Route path="credits" element={<Credits state={this.state}/>} />
             <Route path="varietals" element={<WineMapChart state={this.state}/>} />
             <Route path="wine-menu" element={<WineMenu state={this.state}/>} />
+            <Route path="missing-pairings" element={<MissingPairings state={this.state}/>} />
             <Route path="*" element={<NotFound />} />
           </Routes>
 
