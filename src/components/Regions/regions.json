@@ -23,6 +23,12 @@
         "Region location": "Piemonte, Italy",
         "Country": "Italy"
     },
+    "Alessandria": {
+        "Region Image": "Piedmont.svg",
+        "Region Summary": "Alessandria, located in the southeastern part of Piemonte, Italy, is known for its role in producing elegant wines from appellations such as Gavi DOCG. The region’s rolling hills and proximity to the Ligurian coast contribute to fresh, mineral-driven wines with bright acidity and citrus character, primarily from the Cortese grape.",
+        "Region location": "Alessandria, Piemonte, Italy",
+        "Country": "Italy"
+    },
     "Willamette Valley": {
         "Region Image": "Willamette.png",
         "Region Summary": "Willamette Valley in Oregon is a renowned cool-climate wine region producing elegant and aromatic Pinot Gris and Chardonnay. Its long growing season and volcanic soils contribute to wines with vibrant acidity and expressive fruit.",
