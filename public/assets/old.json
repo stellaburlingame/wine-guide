@@ -904,5 +904,69 @@
         "description": "This white’s mix of fresh lemon, pear and pomelo is pure and focused, with hints of peach blossoms, creamy oolong tea and dried ginger. Lemon oil and fresh-clipped herb notes linger on the finish."
       }
     ]
+},
+
+{
+"Wine Type": "Rose",
+"Categories": ["Glass"],
+"Blend": "81% Pinot Noir, 11% Petite Sirah, 6% Muscat Canelli, 2% Moscato Giallo",
+"Wine Name": "Rosé, Banshee, Sonoma County",
+"Producer": "Banshee Wines",
+"Vintage": 2023,
+"Glass Position": 5,
+"Tannin Level": "",
+"Tannin Characteristics": "",
+"Body": "Light",
+"Body Characteristics": "Light, lively structure with refreshing weight and bright fruit-driven profile.",
+"Finish": "Medium",
+"Finish Characteristics": "Clean and crisp with lingering watermelon, peach, and citrus notes.",
+"Acidity": "High",
+"Aroma": "Candied peach, watermelon, blood orange, and bright fresh fruit aromas.",
+"Flavor": "Pink starburst candy, peach, watermelon, and blood orange with vibrant fruit intensity.",
+"Style": "Dry Rosé Wine",
+"Vinification": "Whole cluster pressed with minimal skin contact. Components fermented separately for approximately 14 days at cool temperatures in stainless steel tanks.",
+"Maturation": "Short maturation to preserve freshness and fruit purity.",
+"Type of cask": "Stainless steel",
+"Color": "Bright pale pink",
+"Region": "Sonoma",
+"Appellation": "Sonoma County",
+"Vineyard": "Russian River Valley and Guenoc vineyards with additional Sonoma County selections.",
+"Sweetness": "Dry",
+"Varietal": "Rose",
+"General Recommended Accompanies": "",
+"Stella Recommended": "",
+"Image": "BansheeRose2023.png",
+"Summary": "The Banshee Rosé 2023 from Sonoma County showcases vibrant acidity and playful fruit character developed during a cooler growing season. Crafted primarily from Pinot Noir, the wine bursts with watermelon, peach, and blood orange flavors layered with nostalgic pink candy notes. Fermented in stainless steel to preserve freshness, this rosé is crisp, lively, and refreshing, ideal for warm weather enjoyment.",
+"Unique Summary": "A playful Sonoma rosé bursting with pink candy, watermelon, and citrus brightness driven by cool-climate acidity.",
+"DOCG": false,
+"DOC": false,
+"Glass_Price": 15,
+"Bottle_Price": 0,
+"PDF": "BansheeRose2023.pdf",
+"Top Icons": [
+"Fruity/Berry",
+"Stone Fruit",
+"Citrus",
+"Balanced"
+],
+"Sustainability": "",
+"Vegan": false,
+"Hex": "#f2a3ad",
+"New Wine": true,
+"introduced":  "2026-03-15",
+"Reviews": [
+  {
+    "points": 90,
+    "reviewer": "Wine Enthusiast",
+    "description": "Juicy and compelling in fresh berry fruit, this wine offers light baking spice and dried herb components that balance it and provide complexity. Crisp and light in style, it's ready for summertime sipping."
+  },
+
+  {
+    "points": 90,
+    "reviewer": "Wilfred Wong of Wine.com",
+    "vintage": 2018,
+    "description": "COMMENTARY: The Banshee Rosé is one of my favorites in the marketplace, and the 2018 vintage is true to excellent self. TASTING NOTES: This wine is delicious and nicely balanced, with a bit of perkiness in the finish. Its aromas and flavors of ripe raspberry and an accent of minerality should pair it nicely with cashew chicken accented by a touch of chili oil. (Tasted: March 8, 2019, San Francisco, CA)"
+  }
+]
 }
 ]

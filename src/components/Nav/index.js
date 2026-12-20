@@ -43,6 +43,12 @@ function Index() {
                 >
                     Wine List
                 </NavLink>
+                <NavLink
+                    to="/wine-profiles"
+                    className={({ isActive }) => "nav-link" + (isActive ? " nav-active" : "")}
+                >
+                    Wine Profiles
+                </NavLink>
                 {/*
                 <NavLink
                     to="/find-your-wine"
