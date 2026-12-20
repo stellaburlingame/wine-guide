@@ -443,6 +443,7 @@
   "Vegan": false
 },
 {
+  "Categories": ["Glass"],
   "Wine Type": "Rose",
   "Blend": "85% Grenache, 15% Blaufränkisch",
   "Wine Name": "Fableist Rosé",
@@ -759,6 +760,7 @@
 },
 {
   "Wine Type": "Bianco",
+  "Categories": ["Glass"],
   "Blend": "",
   "Wine Name": "Emmolo Sauvignon Blanc",
   "Producer": "Emmolo",
