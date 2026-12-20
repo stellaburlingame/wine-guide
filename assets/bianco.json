@@ -442,56 +442,10 @@
   "Sustainability": "",
   "Vegan": false
 },
-{
-  "Categories": ["Glass"],
-  "Wine Type": "Rose",
-  "Blend": "85% Grenache, 15% Blaufränkisch",
-  "Wine Name": "Fableist Rosé",
-  "Producer": "Fableist Wine Company",
-  "Vintage": 2022,
-  "Tannin Level": "",
-  "Tannin Characteristics": "",
-  "Body": "Light",
-  "Body Characteristics": "Bright, fresh and youthful",
-  "Finish": "Medium",
-  "Finish Characteristics": "Refreshing and tart, with citrus and watermelon",
-  "Acidity": "High",
-  "Aroma": "Freshly expressed lime peel and guava",
-  "Flavor": "White peach, tart lemonade and watermelon agua fresca",
-  "Style": "Dry Rosé",
-  "Vinification": "100% estate grown and picked specifically for rosé (no saignée). Whole clusters sent directly to press and fermented in stainless steel tanks with native yeasts. Blended and bottled in January 2023 to keep its youthful, bright energy.",
-  "Maturation": "3 months in 100% stainless steel",
-  "Type of cask": "Stainless steel",
-  "Color": "",
-  "Region": "Paso Robles",
-  "Appellation": "Central Coast",
-  "Vineyard": "Pomar Junction, Vineyard 101",
-  "Sweetness": "Dry",
-  "Varietal": "Grenache",
-  "General Recommended Accompanies": "",
-  "Stella Recommended": "",
-  "Image": "FableistRose2022.png",
-  "Summary": "A **Grenache-led rosé** with 15% **Blaufränkisch**, grown on Fableist's estate vineyards specifically for rosé and pressed **whole cluster**. Fermented with **native yeasts** in stainless steel, it opens with **lime peel and guava** and moves to **white peach, tart lemonade and watermelon**. Bottled early to keep it **bright and fresh**.",
-  "Unique Summary": "An estate-grown rosé made on purpose rather than by saignée, with no additives and minimal sulfur.",
-  "DOCG": false,
-  "DOC": false,
-  "Glass_Price": 16,
-  "Bottle_Price": 0,
-  "PDF": "FableistRose2022.pdf",
-  "Top Icons": [
-    "Citrus",
-    "Tropical Fruit",
-    "Stone Fruit",
-    "Fruity/Berry"
-  ],
-  "Sustainability": "Sustainable",
-  "Vegan": true,
-  "Hex": "#F2C4B0",
-  "New Wine": true,
-  "introduced":  "2025-12-19"
-},
+
 {
   "Wine Type": "Rose",
+  "Categories": ["Bianco"],
   "Blend": "",
   "Wine Name": "Calafuria",
   "Producer": "Tormaresca",
@@ -536,7 +490,7 @@
   "Vegan": false,
   "Hex": "#D99C8A",
   "New Wine": true,
-  "introduced":  "2025-12-19"
+  "introduced":  "2026-12-01"
 },
 {
   "Wine Type": "Bianco",
@@ -804,7 +758,7 @@
   "Vegan": false,
   "Hex": "#EFEBB4",
   "New Wine": true,
-  "introduced":  "2025-12-19"
+  "introduced":  "2026-12-01"
 },
 {
 "Wine Type": "Bianco",
