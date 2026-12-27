@@ -51,7 +51,7 @@ function Index(props) {
         <span className="card-title" style={{ fontWeight: 'bold', fontSize: '.95rem' }}>
             {wine['Wine Name']}
         </span>
-        {' '} <Vintage>{wine['Vintage']}</Vintage> {' '}
+        {' '} {wine['Vintage'] && <Vintage>{wine['Vintage']}</Vintage>} {' '}
         {wine.DOCG && (
             <DOCG onClick={() => handleDefinitionShow("DOCG")} />
         )} {' '}
@@ -143,6 +143,7 @@ function Index(props) {
                     </Badge>
             </ListGroup.Item>
             )} */}
+            {wine["Stella Recommended"] && (
             <ListGroup.Item>
             <strong>Stella pairing:</strong> {wine["Stella Recommended"].split(', ').map((pairing, i) => (
                 <Badge bg="light" text="dark" key={i} className="wine-pairing-text">
@@ -150,7 +151,10 @@ function Index(props) {
                 </Badge>
             ))}
             </ListGroup.Item>
+            )}
+            {wine["General Recommended Accompanies"] && (
             <ListGroup.Item><strong>Winemaker paring:</strong> {wine["General Recommended Accompanies"]}</ListGroup.Item>
+            )}
         </ListGroup>
         </Row>
         <div className="card-header">
@@ -159,8 +163,12 @@ function Index(props) {
         </div>
         <div className="row">
             <ListGroup variant="flush" className="col-lg-6 col-md-12 col-sm-12 wine-list-group">
-            <ListGroup.Item><strong>Flavor:</strong> {wine["Flavor"]}</ListGroup.Item>
-            <ListGroup.Item><strong>Aroma:</strong> {wine["Aroma"]}</ListGroup.Item>
+            {wine["Flavor"] && (
+                <ListGroup.Item><strong>Flavor:</strong> {wine["Flavor"]}</ListGroup.Item>
+            )}
+            {wine["Aroma"] && (
+                <ListGroup.Item><strong>Aroma:</strong> {wine["Aroma"]}</ListGroup.Item>
+            )}
             {wine["Finish"] && (
                 <ListGroup.Item><strong>Finish:</strong> {wine["Finish"]}</ListGroup.Item>
             )}
@@ -172,11 +180,13 @@ function Index(props) {
         )}   */}
             </ListGroup>
             <ListGroup className="col-lg-6 col-md-6 col-sm-12 wine-list-group" variant="flush">
+                {(wine["Body"] || wine["Body Characteristics"]) && (
                 <ListGroup.Item>
                     <strong>Body: </strong>{wine["Body Characteristics"]}
                     <ProgressBar type="body" value={wine["Body"]} color={wine['Hex']} />
                 </ListGroup.Item>
-                {wine['Tannin Level'] !== "" && (
+                )}
+                {wine['Tannin Level'] && (
                     <ListGroup.Item>
                         <strong>Tannins: </strong>{wine["Tannin Characteristics"]}
                         <ProgressBar type="tannin" value={wine["Tannin Level"]} color={wine['Hex']} />
@@ -188,8 +198,12 @@ function Index(props) {
         <strong className="card-header">Winemaking</strong>
         <div className="winemaking p-0">
             <ListGroup variant="flush">
-            <ListGroup.Item><strong>Vinification:</strong> {wine["Vinification"]}</ListGroup.Item>
-            <ListGroup.Item><strong>Maturation:</strong> {wine["Maturation"]}</ListGroup.Item>
+            {wine["Vinification"] && (
+                <ListGroup.Item><strong>Vinification:</strong> {wine["Vinification"]}</ListGroup.Item>
+            )}
+            {wine["Maturation"] && (
+                <ListGroup.Item><strong>Maturation:</strong> {wine["Maturation"]}</ListGroup.Item>
+            )}
             {wine["Aging"] && (
                 <ListGroup.Item><strong>Aging:</strong> {wine["Aging"]}</ListGroup.Item>
             )}
