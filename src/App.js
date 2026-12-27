@@ -11,6 +11,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 
 import './App.css';
 
+import { loadWines } from "./utils/wineSheet";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 import Wine from "./pages/wine";
@@ -36,16 +37,8 @@ class App extends React.Component {
     // Add logic to set selectedType and filter by Wine Type based on hash on mount
     componentDidMount() {
 
-      Promise.all(
-        ["italiano", "rosso", "bianco", "sparkling"].map((type) =>
-          fetch(`${process.env.PUBLIC_URL}/assets/${type}.json`).then((res) =>
-            res.json()
-          )
-        )
-      )
-      .then((results) => {
-        // Flatten all JSON arrays and set once
-        const combinedData = results.flat();
+      loadWines()
+      .then((combinedData) => {
         this.setState({ specs: combinedData });
         // Assign a random background offset class for each wine
         const offsetClasses = ['random-offset-1', 'random-offset-2', 'random-offset-3', 'random-offset-4', 'random-offset-5'];
@@ -82,10 +75,28 @@ class App extends React.Component {
             }
           });
         }
+
+        // New version downloaded and waiting (set up in index.js)
+        if (window.waitingServiceWorker) this.showUpdateModal();
+        window.addEventListener('swUpdateReady', this.showUpdateModal);
     }
 
     componentWillUnmount() {
         window.removeEventListener('scroll', this.checkScrollTop);
+        window.removeEventListener('swUpdateReady', this.showUpdateModal);
+    }
+
+    showUpdateModal = () => {
+        this.setState({ showUpdateModal: true });
+    }
+
+    // Activates the waiting version; index.js reloads the page once it takes over
+    handleUpdate = () => {
+        if (window.waitingServiceWorker) {
+            window.waitingServiceWorker.postMessage({ type: 'SKIP_WAITING' });
+        } else {
+            window.location.reload();
+        }
     }
     scrollToTop = () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -152,7 +163,7 @@ class App extends React.Component {
           <Modal.Footer>
             <Button
               variant="primary"
-              onClick={() => window.location.reload()}
+              onClick={this.handleUpdate}
             >
               Update
             </Button>

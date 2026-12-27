@@ -1,3 +1,3 @@
-const version = "26.12.19.04"
+const version = "26.12.26.01"
 
 export default version;
