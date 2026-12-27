@@ -40,10 +40,26 @@ function updateReady(worker) {
   window.dispatchEvent(new Event('swUpdateReady'));
 }
 
-// If the user leaves or closes the app without tapping Update,
-// switch to the new version in the background
+// Look for a new deploy while the app is open. If one is found,
+// onUpdate below runs and the popup appears.
+function checkForUpdate() {
+  if (!('serviceWorker' in navigator) || window.waitingServiceWorker) return;
+  navigator.serviceWorker
+    .getRegistration()
+    .then((reg) => reg && reg.update())
+    .catch(() => {}); // offline, try again next time
+}
+setInterval(() => {
+  if (document.visibilityState === 'visible') checkForUpdate();
+}, 5 * 60 * 1000);
+
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'hidden' && window.waitingServiceWorker) {
+  if (document.visibilityState === 'visible') {
+    // Coming back to the app
+    checkForUpdate();
+  } else if (window.waitingServiceWorker) {
+    // If the user leaves or closes the app without tapping Update,
+    // switch to the new version in the background
     window.waitingServiceWorker.postMessage({ type: 'SKIP_WAITING' });
   }
 });
